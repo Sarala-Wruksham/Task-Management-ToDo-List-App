@@ -1,0 +1,85 @@
+/* 🎨 Background Gradient */
+body {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 40px;
+    color: #fff;
+    text-align: center;
+}
+
+.account-container {
+    max-width: 600px;
+    margin: 0 auto;
+    animation: fadeIn 1.5s ease;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.account-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    animation: slideUp 1s ease;
+}
+
+.account-info p {
+    font-size: 1.5rem;
+    margin: 15px 0;
+    animation: fadeInText 1s ease;
+}
+
+.account-actions {
+    margin-top: 30px;
+}
+
+.account-actions button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.account-actions button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #764ba2, #667eea);
+}
+
+/* 🌟 Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInText {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+    .account-info p {
+        font-size: 1.2rem;
+    }
+
+    .account-actions button {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+}

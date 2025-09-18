@@ -1,0 +1,9 @@
+<div class="toasts">
+  <div class="toast" *ngFor="let t of toasts()" [class.success]="t.type==='success'" [class.error]="t.type==='error'">
+    <span>{{ t.message }}</span>
+    <button (click)="dismiss(t.id)">✕</button>
+  </div>
+  <div class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</div>
+
+

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard - Task Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css"/>
+</head>
+
+<body>
+  <div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <h2>TaskManager</h2>
+      <ul>
+        <li><a href="#">📊 Dashboard</a></li>
+        <li><a href="#">📝 Tasks</a></li>
+        <li><a href="#">👥 Users</a></li>
+        <li><a href="#">⚙️ Settings</a></li>
+        <li><a href="#">🔓 Logout</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header>
+        <h1>🌟 Admin Dashboard</h1>
+        <div class="user-profile">
+          <span>Admin</span>
+        </div>
+      </header>
+
+      <section class="stats-cards">
+        <div class="card total-users">
+          <h2>120</h2>
+          <p>Total Users</p>
+        </div>
+
+        <div class="card total-tasks">
+          <h2>350</h2>
+          <p>Total Tasks</p>
+        </div>
+
+        <div class="card completed-tasks">
+          <h2>270</h2>
+          <p>Completed Tasks</p>
+        </div>
+
+        <div class="card pending-tasks">
+          <h2>80</h2>
+          <p>Pending Tasks</p>
+        </div>
+      </section>
+
+      <section class="recent-activity">
+        <h2>📋 Recent Activity</h2>
+        <ul>
+          <li>User John added a new task "Complete Project Report"</li>
+          <li>User Alice marked "Update Documentation" as completed</li>
+          <li>User Bob created a new user account</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>© 2025 Task Manager App | Designed by YourName</p>
+      </footer>
+    </main>
+
+  </div>
+</body>
+
+</html>

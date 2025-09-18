@@ -1,0 +1,11 @@
+.app-shell { position: relative; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; }
+.app-header { position: sticky; top: 0; z-index: 10; display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 16px; padding: 12px 20px; background: rgba(255,255,255,0.7); backdrop-filter: blur(10px); border-bottom: 1px solid #e5e7eb; }
+.brand { font-weight: 800; letter-spacing: .3px; cursor: pointer; color: #111827; }
+.nav-links a, .auth-links a { margin: 0 8px; text-decoration: none; color: #374151; padding: 6px 10px; border-radius: 8px; transition: background-color .2s, color .2s; }
+.nav-links a:hover, .auth-links a:hover { background: #eef2ff; color: #4f46e5; }
+.nav-links a.active { background: #e0e7ff; color: #4338ca; }
+.app-main { padding: 20px; }
+.app-footer { padding: 16px 20px; text-align: center; color: #6b7280; border-top: 1px solid #e5e7eb; background: rgba(255,255,255,0.65); backdrop-filter: blur(10px); }
+.bg-blob { position: fixed; inset: auto auto 10% -10%; width: 520px; height: 520px; background: radial-gradient(closest-side, rgba(99,102,241,.15), transparent 70%); filter: blur(8px); pointer-events: none; z-index: 0; }
+.bg-blob.two { inset: 5% -10% auto auto; background: radial-gradient(closest-side, rgba(236,72,153,.12), transparent 70%); }
+

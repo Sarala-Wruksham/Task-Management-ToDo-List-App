@@ -1,0 +1,27 @@
+<div class="taskcreate-container">
+  <h1>➕ Create New Task</h1>
+
+  <form class="task-form" [formGroup]="form" (ngSubmit)="submit()">
+    <label for="title">Task Title</label>
+    <input type="text" id="title" formControlName="title" placeholder="Enter task title" />
+
+    <label for="description">Description</label>
+    <textarea id="description" formControlName="description" rows="4" placeholder="Enter task description"></textarea>
+
+    <label for="dueDate">Due Date</label>
+    <input type="date" id="dueDate" formControlName="dueDate" />
+
+    <label for="priority">Priority</label>
+    <select id="priority" formControlName="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <button type="submit">Create Task</button>
+  </form>
+
+  <div class="loading-message">
+    <p class="animated-dots">Processing task creation<span>.</span><span>.</span><span>.</span></p>
+  </div>
+</div>

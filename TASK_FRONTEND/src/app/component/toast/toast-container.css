@@ -1,0 +1,8 @@
+.toasts { position: fixed; right: 20px; bottom: 20px; display: grid; gap: 10px; z-index: 50; }
+.toast { display: grid; grid-auto-flow: column; align-items: center; gap: 10px; background: #111827; color: white; padding: 10px 14px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.25); animation: slide-up .25s ease-out both; }
+.toast.success { background: #065f46; }
+.toast.error { background: #7f1d1d; }
+.toast button { background: transparent; border: none; color: inherit; cursor: pointer; font-size: 16px; }
+@keyframes slide-up { from { transform: translateY(6px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+

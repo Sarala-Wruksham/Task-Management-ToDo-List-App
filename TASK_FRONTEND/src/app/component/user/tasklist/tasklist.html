@@ -1,0 +1,38 @@
+<div class="tasklist-container">
+  <h1>📝 Task List</h1>
+
+  <table class="tasks-table" *ngIf="tasks().length; else empty">
+    <thead>
+      <tr>
+        <th>Task ID</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Priority</th>
+        <th>Due Date</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let t of tasks()">
+        <td>{{ t.id }}</td>
+        <td>{{ t.title }}</td>
+        <td>{{ t.description }}</td>
+        <td>{{ t.priority | titlecase }}</td>
+        <td>{{ t.dueDate }}</td>
+        <td>{{ t.status }}</td>
+        <td>
+          <a class="edit-btn" [routerLink]="['/user/taskedit']" [queryParams]="{ id: t.id }">Edit</a>
+          <button class="delete-btn" (click)="delete(t.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #empty>
+    <div class="loading-message">
+      <p>No tasks yet. <a routerLink="/user/taskcreate">Create your first task</a>.</p>
+    </div>
+  </ng-template>
+</div>

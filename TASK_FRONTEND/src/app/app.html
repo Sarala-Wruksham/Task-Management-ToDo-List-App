@@ -1,0 +1,30 @@
+<div class="app-shell">
+  <div class="gradient-bg"></div>
+  <header class="app-header">
+    <div class="brand" routerLink="/user/landingpage"><img src="assets/images/images2.jpg" alt="Logo" style="vertical-align: middle; width:24px; height:24px; margin-right:8px;">
+ Task Manager</div>
+    <nav class="nav-links" *ngIf="isLoggedIn(); else locked">
+      <a routerLink="/user/tasklist" routerLinkActive="active">Tasks</a>
+      <a routerLink="/user/taskcreate" routerLinkActive="active">Create</a>
+      <a routerLink="/user/account" routerLinkActive="active">Account</a>
+    </nav>
+    <div class="auth-links">
+      <button class="btn-outline" (click)="toggleTheme()" aria-label="Toggle theme">🌓</button>
+      <a routerLink="/user/login" *ngIf="!isLoggedIn()">Login</a>
+      <a routerLink="/user/signup" *ngIf="!isLoggedIn()">Sign Up</a>
+      <a routerLink="/admin/login" *ngIf="!isAdmin()">Admin</a>
+      <a href="#" (click)="$event.preventDefault(); logout()" *ngIf="isLoggedIn()">Logout</a>
+    </div>
+  </header>
+  <main class="app-main">
+    <router-outlet></router-outlet>
+  </main>
+  <footer class="app-footer">© 2025 Task Manager</footer>
+  <div class="bg-blob"></div>
+  <div class="bg-blob two"></div>
+  <app-toast-container></app-toast-container>
+</div>
+
+<ng-template #locked>
+  <div class="nav-links" style="opacity: .6">Login to access features</div>
+</ng-template>

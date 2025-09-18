@@ -1,0 +1,15 @@
+<div class="account-container">
+    <h1>👤 My Account</h1>
+
+    <div class="account-card">
+      <div class="account-info">
+        <p><strong>Name:</strong> {{ (auth.currentUser() || {}).name || 'User' }}</p>
+        <p><strong>Email:</strong> {{ (auth.currentUser() || {}).email }}</p>
+        <p><strong>Role:</strong> {{ (auth.currentUser() || {}).role | titlecase }}</p>
+      </div>
+
+      <div class="account-actions">
+        <a class="edit-btn" routerLink="/user/tasklist">🔙 Back to Tasks</a>
+      </div>
+    </div>
+  </div>
